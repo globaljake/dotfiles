@@ -1,6 +1,5 @@
 export PATH=$HOME/bin:/usr/local/bin:/usr/local/sbin:/opt/homebrew/bin:$PATH
 export EDITOR="nvim"
-export TERM="xterm-256color"
 
 # mise (runtime version manager)
 eval "$(mise activate zsh)"

@@ -15,6 +15,7 @@ git clone https://github.com/globaljake/dotfiles.git ~/.dotfiles
 ```sh
 ln -sf ~/.dotfiles/.config/.* ~
 ln -sf ~/.dotfiles/.config/starship.toml ~/.config/
+mkdir -p ~/.config/ghostty && ln -sf ~/.dotfiles/.config/ghostty/config ~/.config/ghostty/config
 ```
 
 ### ✅ Step 3. Run `install.sh`

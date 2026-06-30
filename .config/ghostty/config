@@ -1,0 +1,3 @@
+# Ghostty config — ported from the old Terminal.app "Dracula" profile.
+theme = Dracula
+font-family = "Liga SFMono Nerd Font"
