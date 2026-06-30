@@ -7,6 +7,10 @@ export PATH=/opt/homebrew/bin:$PATH
 # Install applications from Brewfile
 brew bundle --global
 
+# Enable the repo's tracked git hooks (pre-commit guard blocks committing the
+# age private key / plaintext secrets — see scripts/hooks/pre-commit)
+git -C ~/.dotfiles config core.hooksPath scripts/hooks
+
 # Install build dependencies for mise-managed runtimes
 brew install autoconf openssl wxwidgets libxslt fop  # erlang
 brew install gpg gawk                                 # nodejs

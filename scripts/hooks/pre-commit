@@ -1,0 +1,19 @@
+#!/bin/sh
+# Block committing the age secret key
+
+block() {
+  echo "🛑 pre-commit BLOCKED: $1" >&2
+  exit 1
+}
+
+# No staged paths under .age/ or secrets/
+if git diff --cached --name-only | grep -qE '(^|/)(\.age|secrets)/'; then
+  block "plaintext key/secret staged"
+fi
+
+# No age private key in staged content
+if git diff --cached -U0 | grep -qE 'AGE-SECRET-KEY-1[A-Z0-9]{40,}'; then
+  block "AGE-SECRET-KEY found in staged content"
+fi
+
+exit 0

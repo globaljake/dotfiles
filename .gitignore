@@ -1,2 +1,3 @@
-# Unencrypted secrets folder - NEVER commit this
+# AGE private key and unencrypted secrets folder - NEVER commit
+.age/
 secrets/
