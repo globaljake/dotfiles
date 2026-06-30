@@ -1,0 +1,6 @@
+# Increase timeout for slow commands like elm version detection
+command_timeout = 2000
+
+# Disable elm module to avoid the timeout entirely (alternative option)
+# [elm]
+# disabled = true

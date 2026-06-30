@@ -10,10 +10,11 @@ My minimal approach to maintaining my essential applications, configuration file
 git clone https://github.com/globaljake/dotfiles.git ~/.dotfiles
 ```
 
-### 🤓 Step 2. Symlink contents of the `.config` directory to `~`
+### 🤓 Step 2. Symlink config files
 
 ```sh
 ln -sf ~/.dotfiles/.config/.* ~
+ln -sf ~/.dotfiles/.config/starship.toml ~/.config/
 ```
 
 ### ✅ Step 3. Run `install.sh`
