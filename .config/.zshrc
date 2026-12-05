@@ -79,3 +79,5 @@ tshare() {
   cloudflared tunnel --url "http://localhost:$port"
 }
 export PATH="$HOME/.local/bin:$PATH"
+
+[ -f "/Users/globaljake/.ghcup/env" ] && . "/Users/globaljake/.ghcup/env" # ghcup-env
